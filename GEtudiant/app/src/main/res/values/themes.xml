@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.GetudiantApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF6B35</item>
+        <item name="colorPrimaryVariant">#E05C2C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FF9F1C</item>
+        <item name="android:statusBarColor">#E05C2C</item>
+    </style>
+</resources>
